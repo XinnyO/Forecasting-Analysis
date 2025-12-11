@@ -1,4 +1,3 @@
-Introduction
 In this analysis, we aim to forecast Octopus Energy Customer electricity demand. The approach is divided into two key parts:
 Identifying Customers with Electric Vehicles (EVs):
 The first step focuses on distinguishing customers likely to own electric vehicles based on their energy usage patterns. This involves analyzing half-hourly consumption data and identifying characteristic trends such as spikes in evening or overnight usage that may indicate EV charging pattern.
